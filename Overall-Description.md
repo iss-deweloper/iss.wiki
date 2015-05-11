@@ -1,0 +1,17 @@
+# ISS
+ISS is a place where an author may add a visual content and publish it on the defined set of screens.
+
+ISS allows to add content easily from:
+* local graphic files
+* remote graphic files
+* remote pages (using iframes)
+
+Content may have it's validity period set. That allows to pre-define content to be show in future and also to limit its validity period to certain date.
+
+Content is distributed over screens depending on tags attached to the content and to the screen.
+
+## Technical description
+
+ISS is a J2EE application that uses JPA to communicate with SQL Database where all configuration is stored.
+
+ISS works successfully on Tocat7 AS as well as on JBoss AS. MySQL is an example database 
