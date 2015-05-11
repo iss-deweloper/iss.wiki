@@ -1,5 +1,7 @@
 # ISS User Stories
 
+*To be updated*
+
 ## Administrator
 
 * As an Administrator I want to add new User to allow her to log in to the ISS
