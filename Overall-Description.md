@@ -13,5 +13,15 @@ Content is distributed over screens depending on tags attached to the content an
 ## Technical description
 
 ISS is a J2EE application that uses JPA to communicate with SQL Database where all configuration is stored.
-
 ISS works successfully on Tocat7 AS as well as on JBoss AS. MySQL is an example database 
+
+## Internal Architecture
+### Views (pages) 
+![ssoA6ObH5FXnArKMMpPr6iw.png](https://draftin.com:443/images/15295?token=Ff0ATE9x_g05GQ9Iexk87wfwzMdX8AAruIm-gSCR2TwtHsRfHXyRalon64GcXkPFbdem63305KM3KCaoVmTsdRE)
+
+[[View Detailed Description]]
+
+### Database
+![ISS DB](https://draftin.com:443/images/15296?token=dZ_hnFRyVjYA5kKwePnXX1anQgNKUWhFk9SIWChmj-4iCN2OutSNlBq13SCIyFhkEcfBZqYclhIkVCzppWdGJ8o)
+
+[[Database Details]]
