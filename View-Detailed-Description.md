@@ -40,7 +40,7 @@
 * selected  content to be presented on given screen
 
 ### register - optional
-*  for to add new User
+*  form for creating new User
 
 ### admin - hidden
 * information about system
