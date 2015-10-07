@@ -1,6 +1,7 @@
 # Prerequisities
 
-* ISS is installed on server with an address: http://iss.internal (see [InstallationInstruction])
+* ISS is installed on server with an address: http://iss.internal 
+   <br/>(see also:[[Installation Instruction | InstallationInstruction]])
 * You have an username and a password
 
 # Initial configuration on ISS
