@@ -9,8 +9,14 @@ Assuming you have an operating system that is able to run [VirtualBox](http://vi
 # Create a virtual machine (VM) using downloaded image file.
 ## Create VM with 8GB HDD, 1GB RAM
 ## Update with following commands
-##* <code>sudo apt-get install git mvn vim</code> 
-# Create a git configuration on the VM 
+##* Log in to root account: <br/><code>sudo su -</code>
+##* Install VBoxAdditions
+##* Add missing packages: <br/><code>apt-get install git maven vim</code>
+##* Install Oracle Java: <br/><code>add-apt-repository ppa:webupd8team/java</code><br/><code>apt-get update</code><br/><code>apt-get install oracle-java7-installer</code> 
+##* Download and install Eclipse <br/><code>mkdir /local; cd /local/; </code><br/><code>wget http://artfiles.org/eclipse.org//technology/epp/downloads/release/mars/1/eclipse-jee-mars-1-linux-gtk.tar.gz </code><br/><code>tar zxvf eclipse-jee-mars-1-linux-gtk.tar.gz</code><br/><code>ln -s /local/eclipse/eclipse /usr/local/bin/eclipse</code>
+##* Make a Eclipse shortcut<br/><code>vim /usr/share/applications/eclipse-mars.desktop</code><br/>Insert:<br/>''[Desktop Entry]<br/>Name=Eclipse Mars<br/>Comment=IDE<br/>Exec=eclipse<br/>Icon=/local/eclipse/icon.xpm<br/>Terminal=false<br/>Type=Application<br/>Categories=Development''<br/>
+
+# Create a git configuration on the VM
 
 == Step 1 Importing of the project==
 
