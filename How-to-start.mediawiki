@@ -1,0 +1,20 @@
+== Step 0 Preparation of environment ==
+Preparation of development environment from scratch.
+
+Assuming you have an operating system that is able to run [VirtualBox](http://virtualbox.org) (or similar).
+
+=== VM Preparation ===
+# Download Xubuntu image from: http://xubuntu.org/ Use *.i386.iso file.
+# Download Virtual box from: https://www.virtualbox.org/ and install it.
+# Create a virtual machine (VM) using downloaded image file.
+## Create VM with 8GB HDD, 1GB RAM
+## Update with following commands
+##* <code>sudo apt-get install git mvn vim</code> 
+# Create a git configuration on the VM 
+
+== Step 1 Importing of the project==
+
+== Step 2 Working with the project ==
+
+== Step 3 Local execution == 
+
