@@ -1,7 +1,7 @@
 == Step 0 Preparation of environment ==
 Preparation of development environment from scratch.
 
-Assuming you have an operating system that is able to run [VirtualBox](http://virtualbox.org) (or similar).
+Assuming you have an operating system that is able to run [http://virtualbox.org VirtualBox] (or similar).
 
 === VM Preparation ===
 # Download Xubuntu image from: http://xubuntu.org/ Use *.i386.iso file.
@@ -11,16 +11,28 @@ Assuming you have an operating system that is able to run [VirtualBox](http://vi
 ## Update with following commands
 ##* Log in to root account: <br/><code>sudo su -</code>
 ##* Install VBoxAdditions
-##* Add missing packages: <br/><code>apt-get install git maven vim</code>
+##* Add missing packages: <br/><code>apt-get install git maven vim csh</code>
 ##* Install Oracle Java: <br/><code>add-apt-repository ppa:webupd8team/java</code><br/><code>apt-get update</code><br/><code>apt-get install oracle-java7-installer</code> 
 ##* Download and install Eclipse <br/><code>mkdir /local; cd /local/; </code><br/><code>wget http://artfiles.org/eclipse.org//technology/epp/downloads/release/mars/1/eclipse-jee-mars-1-linux-gtk.tar.gz </code><br/><code>tar zxvf eclipse-jee-mars-1-linux-gtk.tar.gz</code><br/><code>ln -s /local/eclipse/eclipse /usr/local/bin/eclipse</code>
 ##* Make a Eclipse shortcut<br/><code>vim /usr/share/applications/eclipse-mars.desktop</code><br/>Insert:<br/>''[Desktop Entry]<br/>Name=Eclipse Mars<br/>Comment=IDE<br/>Exec=eclipse<br/>Icon=/local/eclipse/icon.xpm<br/>Terminal=false<br/>Type=Application<br/>Categories=Development''<br/>
-
-# Create a git configuration on the VM
+##* Logout from root<br/><code>exit</code>
+# Create a git configuration on the VM (See more options here: [https://git-scm.com/book/tr/v2/Customizing-Git-Git-Configuration git configuration])
+ git config --global user.name "John Doe"
+ git config --global user.email johndoe@example.com
+ git config --global core.editor vim
 
 == Step 1 Importing of the project==
+To import the ISS project just simply:
+# Create a directory
+ mkdir -p ~/workspace; cd ~/workspace
+# Clone from git
+ git clone https://github.com/iss-deweloper/iss.git
 
 == Step 2 Working with the project ==
+# Open the Eclipse from the shortcut or from the console
+# Import a maven existing project
+# Select ~/workspace/iss as a base directory
+# Set up git repository to ~/workspace/iss/.git
 
 == Step 3 Local execution == 
 
