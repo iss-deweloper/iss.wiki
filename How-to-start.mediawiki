@@ -30,8 +30,8 @@ To import the ISS project just simply:
 
 == Step 2 Working with the project ==
 # Open the Eclipse from the shortcut or from the console
-# Import a maven existing project
-# Select ~/workspace/iss as a base directory
+# Import an existing maven project
+## Select ~/workspace/iss as a base directory
 # Set up git repository to ~/workspace/iss/.git
 
 == Step 3 Local execution == 
