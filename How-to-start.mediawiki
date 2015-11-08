@@ -20,6 +20,14 @@ Assuming you have an operating system that is able to run [http://virtualbox.org
  git config --global user.name "John Doe"
  git config --global user.email johndoe@example.com
  git config --global core.editor vim
+# Install MySQL server
+## In the terminal type<br/><code>sudo apt-get install mysql-server</code>
+## use ''root123'' as password
+## Create the database and the user: <br/><code>mysql -uroot -p</code><br/><code>create database iss;</code><br/><code>create user iss;</code><br/><code>grant all on iss.* to 'iss'@'localhost' identified by 'iss123';</code><br/><code>exit</code>
+
+# Install Tomcat server
+## In the terminal type<br/><code>sudo apt-get install tomcat7 tomcat7-admin</code>
+## Update file /etc/tomcat7/tomcat-users.xml with the new user with manager-gui role.
 
 == Step 1 Importing of the project==
 To import the ISS project just simply:
