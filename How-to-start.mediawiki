@@ -20,21 +20,24 @@ Assuming you have an operating system that is able to run [http://virtualbox.org
  git config --global user.name "John Doe"
  git config --global user.email johndoe@example.com
  git config --global core.editor vim
+==== MySQL ====
 # Install MySQL server
 ## In the terminal type<br/><code>sudo apt-get install mysql-server</code>
 ## use ''root123'' as password
 ## Create the database and the user: <br/><code>mysql -uroot -p</code><br/><code>create database iss;</code><br/><code>create user iss;</code><br/><code>grant all on iss.* to 'iss'@'localhost' identified by 'iss123';</code><br/><code>exit</code>
 
+====Tomcat====
 # Install Tomcat server
 ## In the terminal type<br/><code>sudo apt-get install tomcat7 tomcat7-admin</code>
-## Update file /etc/tomcat7/tomcat-users.xml with the new user with manager-gui role.
+## Update file /etc/tomcat7/tomcat-users.xml with the new user with manager-gui and admin-gui roles.<br/><code>
+ <user username="admin" password="admin123" roles="manager-gui, admin-gui"/></code>
 
 == Step 1 Importing of the project==
 To import the ISS project just simply:
-# Create a directory
- mkdir -p ~/workspace; cd ~/workspace
-# Clone from git
- git clone https://github.com/iss-deweloper/iss.git
+# Create a directory<br/><code>
+ mkdir -p ~/workspace; cd ~/workspace</code>
+# Clone from git<br/><code>
+ git clone https://github.com/iss-deweloper/iss.git</code>
 
 == Step 2 Working with the project ==
 # Open the Eclipse from the shortcut or from the console
@@ -43,4 +46,13 @@ To import the ISS project just simply:
 # Set up git repository to ~/workspace/iss/.git
 
 == Step 3 Local execution == 
+# Update maven settings file (~/.m2/settings.xml) with<br/><code>
+ <settings xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd"></code><br/><code>  <servers></code><br/><code>   <server></code><br/><code>     <id>local-tomcat</id></code><br/><code>     <username>manager</username></code><br/><code>     <password>manager123</password></code><br/><code>   </server></code><br/><code>  </servers></code><br/><code> </settings></code>
+# You can set up your own username and password
+# Update users for tomcat (/etc/tomcat7/tomcat-users.xml) add: <br/><code>
+ <user username="manager" password="manager123" roles="manager-script"/></code>
+# Restart tomcat<br/><code>
+ sudo /etc/init.d/tomcat7 restart</code>
+# Use command:<br/><code> mvn:tomcat7:redeploy</code><br/> to compile, package and redeploy '''ISS''' on the server.
+# Open [http://localhost:8080/iss] to see the '''ISS''' working :)
 
